@@ -1,3 +1,6 @@
-Welcome to the ctat-log-converter wiki! See the [documentation](http://demisk.github.io/ctat-log-converter/) here.
+### Instructions
 
-[Installation](Installation-Instructions)
+* Installing the tool: [Installation](Installation-Instructions)
+* Running the tool: [Run](Running-Instructions)
+
+_See the sample [documentation](http://demisk.github.io/ctat-log-converter/) here._

@@ -1,4 +1,2 @@
-Download the .jar.
+Download the .jar from [here](http://ctat.pact.cs.cmu.edu/index.php?id=CTATDiskLogConverter).
 
-***
-[here](ctat.pact.cs.cmu.edu)
